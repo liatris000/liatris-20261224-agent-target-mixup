@@ -1,0 +1,25 @@
+{
+  "name": "01_baseline",
+  "description": "前の回の PR が 1 本だけ open で、何も起きていない",
+  "handoff": {
+    "title_prefix": "[Day 1/3 WIP]",
+    "branch": "agent/run-a",
+    "pr_number": 12,
+    "last_pushed_sha": "a1"
+  },
+  "prs": [
+    {
+      "number": 12,
+      "title": "[Day 1/3 WIP] 記事A",
+      "head_ref": "agent/run-a",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-01-05T00:10:00Z",
+      "commits": [
+        "a0",
+        "a1"
+      ]
+    }
+  ],
+  "expected": 12
+}
